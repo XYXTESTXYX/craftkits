@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <!-- Rounded Background Container -->
+  <rect width="32" height="32" rx="8" fill="#0f172a"/>
+  
+  <!-- Subtle Glow Accent -->
+  <rect x="1" y="1" width="30" height="30" rx="7" stroke="#3b82f6" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <!-- Layer 1 (Top Prism/Facet) -->
+  <path d="M16 6L24 10.5L16 15L8 10.5L16 6Z" fill="#3b82f6"/>
+  
+  <!-- Layer 2 (Middle Left Facet) -->
+  <path d="M8 12.5L16 17V21.5L8 17V12.5Z" fill="#2563eb" fill-opacity="0.85"/>
+  
+  <!-- Layer 3 (Middle Right Facet) -->
+  <path d="M24 12.5L16 17V21.5L24 17V12.5Z" fill="#1d4ed8"/>
+  
+  <!-- Bottom Foundation Bar -->
+  <path d="M10 23.5L16 26.5L22 23.5" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -28,7 +28,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-3">Storefront</h4>
             <ul className="space-y-2">
-              <li><a href="#catalog" className="hover:text-white transition-colors">All 11 Kits</a></li>
+              <li><a href="#catalog" className="hover:text-white transition-colors">All Kits</a></li>
               <li><a href="#bundle" className="hover:text-white transition-colors">Lifetime Bundle ($229)</a></li>
               <li><a href="#features" className="hover:text-white transition-colors">Platform Features</a></li>
               <li><a href="#faq" className="hover:text-white transition-colors">Help & FAQ</a></li>
