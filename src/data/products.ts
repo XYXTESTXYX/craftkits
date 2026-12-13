@@ -151,7 +151,7 @@ export const products: Product[] = [
       "Full Light & Dark Theme Support",
       "Component documentation & update guide"
     ],
-    creemCheckoutUrl: "https://creem.io/checkout/YOUR_PRODUCT_ID_98",
+    creemCheckoutUrl: "https://www.creem.io/payment/prod_55f5GxgcVuDmXDvr2bBeNv",
   },
   {
     id: "nextjs-saas-boilerplate",
