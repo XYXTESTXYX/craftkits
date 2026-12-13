@@ -168,7 +168,7 @@ export const products: Product[] = [
       "Component documentation & update guide"
     ],
     // TODO(abdelali): paste the live Creem product URL for this kit, e.g.
-    // "https://www.creem.io/payment/prod_xxxxxxxxxxxxxxxxxxxxxx".
+    // "https://www.creem.io/payment/prod_55f5GxgcVuDmXDvr2bBeNv".
     // Left empty on purpose: the old placeholder URL redirected in a loop.
     image: "/products/complete-saas-design-system.png",
     imageAlt: "Illustration of a design system sheet with a type scale, colour swatches and component tiles from the Complete SaaS Design System.",
