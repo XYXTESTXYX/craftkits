@@ -3,6 +3,7 @@ import "./globals.css";
 import { siteConfig } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: `${siteConfig.name} — Production UI Kits, Boilerplates & Templates`,
   description: siteConfig.description,
   openGraph: {
@@ -12,6 +13,14 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.name} — Production UI Kits, Boilerplates & Templates`,
+    description: siteConfig.description,
+  },
+  alternates: {
+    canonical: "/",
   },
 };
 

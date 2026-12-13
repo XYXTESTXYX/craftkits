@@ -8,7 +8,9 @@ export interface Product {
   category: "Assets" | "Templates" | "Design Systems" | "Boilerplates" | "Bundles";
   fileFormat: string;
   deliverables: string[];
-  creemCheckoutUrl: string; // Replace with your live Creem product link
+  creemCheckoutUrl: string; // Live Creem product URL. Empty string = checkout not configured yet (card renders as unavailable).
+  image: string; // Path under /public, 1200x900 illustrative preview
+  imageAlt: string;
   isPopular?: boolean;
   isFeatured?: boolean;
   badge?: string;
@@ -30,6 +32,8 @@ export const products: Product[] = [
       "Figma component library with auto-layout",
       "Lifetime updates & commercial license"
     ],
+    image: "/products/micro-icons-pack.png",
+    imageAlt: "Illustration of a grid of simple icon tiles from the Vector & UI Micro-Assets Pack.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_2BkWFAJ6jyR3RGs5DaJG5g",
   },
   {
@@ -47,6 +51,8 @@ export const products: Product[] = [
       "Pre-formatted OpenGraph (OG) image templates",
       "Royalty-free commercial use"
     ],
+    image: "/products/social-media-growth-kit.png",
+    imageAlt: "Illustration of three social post cards with a media area from the SaaS Launch & Social Media Kit.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_KqHqeEmWmzg81zbL6xukP",
   },
   {
@@ -64,6 +70,8 @@ export const products: Product[] = [
       "Project Roadmap & Milestone Sprint Boards",
       "Standard Client Onboarding Guide"
     ],
+    image: "/products/freelancer-operations-os.png",
+    imageAlt: "Illustration of a workspace page with a sidebar, a client table and a checklist from the Freelance & Contractor OS.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_3VaZjWDPd7t4G7PCxt6CyS",
   },
   {
@@ -81,6 +89,8 @@ export const products: Product[] = [
       "Typography & Spacing Design Tokens",
       "Copywriting placeholder formulas"
     ],
+    image: "/products/landing-page-wireframes.png",
+    imageAlt: "Illustration of wireframe blocks with placeholder image areas from the Conversion Landing Page Wireframes.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_tOptPmFVOIa7wzsJiqdpU",
   },
   {
@@ -98,6 +108,8 @@ export const products: Product[] = [
       "Follow-up cadence timelines & subject line formulas",
       "Instant Notion and PDF access"
     ],
+    image: "/products/cold-outreach-sales-vault.png",
+    imageAlt: "Illustration of stacked document pages with a highlighted message block from the B2B Sales & Outreach Script Vault.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_7PWoCoczd3E4cPBEhI3UZR",
   },
   {
@@ -117,6 +129,8 @@ export const products: Product[] = [
     ],
     isPopular: true,
     badge: "Popular",
+    image: "/products/dashboard-ui-components.png",
+    imageAlt: "Illustration of a dashboard screen with a sidebar, stat tiles, a chart and a data table from the Tailwind Dashboard UI Kit.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_JgSN2v4iGznZ6rUD8SxXU",
   },
   {
@@ -134,6 +148,8 @@ export const products: Product[] = [
       "Standard Terms of Service & Privacy Templates",
       "Investor Monthly Update Framework"
     ],
+    image: "/products/startup-legal-operations-pack.png",
+    imageAlt: "Illustration of two document pages with numbered clauses and signature lines from the Startup Legal & Operating Agreements pack.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_4gDkJ0Xa3jE4PAzyrTtEdc",
   },
   {
@@ -151,7 +167,12 @@ export const products: Product[] = [
       "Full Light & Dark Theme Support",
       "Component documentation & update guide"
     ],
-    creemCheckoutUrl: "https://creem.io/checkout/YOUR_PRODUCT_ID_98",
+    // TODO(abdelali): paste the live Creem product URL for this kit, e.g.
+    // "https://www.creem.io/payment/prod_xxxxxxxxxxxxxxxxxxxxxx".
+    // Left empty on purpose: the old placeholder URL redirected in a loop.
+    image: "/products/complete-saas-design-system.png",
+    imageAlt: "Illustration of a design system sheet with a type scale, colour swatches and component tiles from the Complete SaaS Design System.",
+    creemCheckoutUrl: "",
   },
   {
     id: "nextjs-saas-boilerplate",
@@ -168,6 +189,8 @@ export const products: Product[] = [
       "MDX-powered documentation & blog engine",
       "1-Click Vercel deployment button"
     ],
+    image: "/products/nextjs-saas-boilerplate.png",
+    imageAlt: "Illustration of a browser window showing a marketing page with a hero, buttons and feature cards from the Production Next.js Website Template.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_5MpgaQUqZlp5wdccsAJw3Y",
   },
   {
@@ -185,6 +208,8 @@ export const products: Product[] = [
       "Hiring & Contractor Assessment Pipeline",
       "Step-by-step SOP library for client delivery"
     ],
+    image: "/products/agency-growth-scaling-suite.png",
+    imageAlt: "Illustration of an agency workspace with a spreadsheet table and kanban columns from the Agency Operations & Scaling Suite.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_1DnVGFP7tn8W8PIqOfquRL",
   },
   {
@@ -204,6 +229,8 @@ export const products: Product[] = [
     ],
     isFeatured: true,
     badge: "Best Value",
+    image: "/products/all-access-lifetime-bundle.png",
+    imageAlt: "Illustration of a grid of preview tiles covering icons, dashboards, documents and design tokens in the All-Access Lifetime Bundle.",
     creemCheckoutUrl: "https://www.creem.io/payment/prod_HRNAYsPLlbFPrj3vqnOLw",
   },
 ];
