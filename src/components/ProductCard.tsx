@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Check, Download, ExternalLink, Sparkles } from "lucide-react";
 import { Product } from "@/data/products";
 
@@ -21,6 +22,18 @@ export default function ProductCard({ product }: ProductCardProps) {
           <span>{product.badge}</span>
         </div>
       )}
+
+      {/* Preview */}
+      <div className="-mx-6 -mt-6 mb-5 overflow-hidden rounded-t-2xl border-b border-slate-100 bg-slate-50">
+        <Image
+          src={product.image}
+          alt={product.imageAlt}
+          width={1200}
+          height={900}
+          sizes="(min-width: 1024px) 360px, (min-width: 768px) 45vw, 92vw"
+          className="h-auto w-full"
+        />
+      </div>
 
       {/* Header */}
       <div className="mb-4">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Sparkles, ArrowRight, ShieldCheck, DownloadCloud } from "lucide-react";
 import { products } from "@/data/products";
 
@@ -34,6 +35,17 @@ export default function LifetimeBanner() {
                   <DownloadCloud className="h-4 w-4 text-blue-400" />
                   <span>Instant GitHub & Drive Access</span>
                 </div>
+              </div>
+
+              <div className="mt-7 overflow-hidden rounded-2xl border border-slate-800">
+                <Image
+                  src={bundle.image}
+                  alt={bundle.imageAlt}
+                  width={1200}
+                  height={900}
+                  sizes="(min-width: 1024px) 600px, 92vw"
+                  className="h-auto w-full"
+                />
               </div>
             </div>
 
