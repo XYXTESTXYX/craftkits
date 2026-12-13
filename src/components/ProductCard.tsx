@@ -79,19 +79,29 @@ export default function ProductCard({ product }: ProductCardProps) {
           </span>
         </div>
 
-        <a
-          href={product.creemCheckoutUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-bold shadow-sm transition-all ${
-            product.isFeatured
-              ? "bg-brand-600 text-white hover:bg-brand-700 shadow-brand-600/20"
-              : "bg-slate-900 text-white hover:bg-slate-800"
-          }`}
-        >
-          <span>Buy Now</span>
-          <ExternalLink className="h-3.5 w-3.5 opacity-70" />
-        </a>
+        {product.creemCheckoutUrl ? (
+          <a
+            href={product.creemCheckoutUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-bold shadow-sm transition-all ${
+              product.isFeatured
+                ? "bg-brand-600 text-white hover:bg-brand-700 shadow-brand-600/20"
+                : "bg-slate-900 text-white hover:bg-slate-800"
+            }`}
+          >
+            <span>Buy Now</span>
+            <ExternalLink className="h-3.5 w-3.5 opacity-70" />
+          </a>
+        ) : (
+          <span
+            aria-disabled="true"
+            title="Checkout for this kit is not set up yet"
+            className="inline-flex cursor-not-allowed items-center gap-1.5 rounded-xl bg-slate-100 px-4 py-2.5 text-xs font-bold text-slate-400"
+          >
+            <span>Coming soon</span>
+          </span>
+        )}
       </div>
     </div>
   );

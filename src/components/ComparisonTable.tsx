@@ -7,7 +7,7 @@ export default function ComparisonTable() {
     { feature: "Figma Variables & Auto-Layout 5.0", scratch: "Static / outdated layers", us: "Full dynamic design tokens" },
     { feature: "Delivery Mechanism", scratch: "Scattered repos & drives", us: "Instant download & email backup" },
     { feature: "Lifetime Updates Included", scratch: "Paid recurring upgrades", us: "100% Free lifetime updates" },
-    { feature: "Full Money-Back Guarantee", scratch: "Rarely supported", us: "Guaranteed digital delivery SLA" },
+    { feature: "14-Day Defect Resolution Guarantee", scratch: "Rarely supported", us: "Full refund if we can't fix it in 24h" },
   ];
 
   return (

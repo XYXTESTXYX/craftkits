@@ -8,7 +8,7 @@ export interface Product {
   category: "Assets" | "Templates" | "Design Systems" | "Boilerplates" | "Bundles";
   fileFormat: string;
   deliverables: string[];
-  creemCheckoutUrl: string; // Replace with your live Creem product link
+  creemCheckoutUrl: string; // Live Creem product URL. Empty string = checkout not configured yet (card renders as unavailable).
   isPopular?: boolean;
   isFeatured?: boolean;
   badge?: string;
@@ -151,7 +151,10 @@ export const products: Product[] = [
       "Full Light & Dark Theme Support",
       "Component documentation & update guide"
     ],
-    creemCheckoutUrl: "https://creem.io/checkout/YOUR_PRODUCT_ID_98",
+    // TODO(abdelali): paste the live Creem product URL for this kit, e.g.
+    // "https://www.creem.io/payment/prod_xxxxxxxxxxxxxxxxxxxxxx".
+    // Left empty on purpose: the old placeholder URL redirected in a loop.
+    creemCheckoutUrl: "",
   },
   {
     id: "nextjs-saas-boilerplate",
