@@ -30,7 +30,7 @@ export const products: Product[] = [
       "Figma component library with auto-layout",
       "Lifetime updates & commercial license"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_2BkWFAJ6jyR3RGs5DaJG5g",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/vector-ui-micro-assets-pack/",
   },
   {
     id: "social-media-growth-kit",
@@ -47,7 +47,7 @@ export const products: Product[] = [
       "Pre-formatted OpenGraph (OG) image templates",
       "Royalty-free commercial use"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_KqHqeEmWmzg81zbL6xukP",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/saas-launch-social-media-kit/",
   },
   {
     id: "freelancer-operations-os",
@@ -64,7 +64,7 @@ export const products: Product[] = [
       "Project Roadmap & Milestone Sprint Boards",
       "Standard Client Onboarding Guide"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_3VaZjWDPd7t4G7PCxt6CyS",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/freelance-contractor-os/",
   },
   {
     id: "landing-page-wireframes",
@@ -81,7 +81,7 @@ export const products: Product[] = [
       "Typography & Spacing Design Tokens",
       "Copywriting placeholder formulas"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_tOptPmFVOIa7wzsJiqdpU",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/conversion-landing-page-wireframes/",
   },
   {
     id: "cold-outreach-sales-vault",
@@ -98,7 +98,7 @@ export const products: Product[] = [
       "Follow-up cadence timelines & subject line formulas",
       "Instant Notion and PDF access"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_7PWoCoczd3E4cPBEhI3UZR",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/b2b-sales-outreach-script-vault/",
   },
   {
     id: "dashboard-ui-components",
@@ -117,7 +117,7 @@ export const products: Product[] = [
     ],
     isPopular: true,
     badge: "Popular",
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_JgSN2v4iGznZ6rUD8SxXU",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/tailwind-dashboard-ui-kit/",
   },
   {
     id: "startup-legal-operations-pack",
@@ -134,7 +134,7 @@ export const products: Product[] = [
       "Standard Terms of Service & Privacy Templates",
       "Investor Monthly Update Framework"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_4gDkJ0Xa3jE4PAzyrTtEdc",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/startup-legal-operating-agreements/",
   },
   {
     id: "complete-saas-design-system",
@@ -151,7 +151,7 @@ export const products: Product[] = [
       "Full Light & Dark Theme Support",
       "Component documentation & update guide"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_55f5GxgcVuDmXDvr2bBeNv",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/complete-saas-design-system/",
   },
   {
     id: "nextjs-saas-boilerplate",
@@ -168,7 +168,7 @@ export const products: Product[] = [
       "MDX-powered documentation & blog engine",
       "1-Click Vercel deployment button"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_5MpgaQUqZlp5wdccsAJw3Y",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/production-next-js-website-template",
   },
   {
     id: "agency-growth-scaling-suite",
@@ -185,7 +185,7 @@ export const products: Product[] = [
       "Hiring & Contractor Assessment Pipeline",
       "Step-by-step SOP library for client delivery"
     ],
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_1DnVGFP7tn8W8PIqOfquRL",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/agency-operations-scaling-suite/",
   },
   {
     id: "all-access-lifetime-bundle",
@@ -204,6 +204,6 @@ export const products: Product[] = [
     ],
     isFeatured: true,
     badge: "Best Value",
-    creemCheckoutUrl: "https://www.creem.io/payment/prod_HRNAYsPLlbFPrj3vqnOLw",
+    creemCheckoutUrl: "https://whop.com/craftkits-175e/the-all-access-lifetime-bundle/",
   },
 ];
