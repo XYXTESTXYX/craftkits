@@ -30,7 +30,7 @@ export const products: Product[] = [
       "Figma component library with auto-layout",
       "Lifetime updates & commercial license"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/vector-ui-micro-assets-pack/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_Jsc8NMIdTig8d",
   },
   {
     id: "social-media-growth-kit",
@@ -47,7 +47,7 @@ export const products: Product[] = [
       "Pre-formatted OpenGraph (OG) image templates",
       "Royalty-free commercial use"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/saas-launch-social-media-kit/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_AVba0vgBWyFlZ",
   },
   {
     id: "freelancer-operations-os",
@@ -64,7 +64,7 @@ export const products: Product[] = [
       "Project Roadmap & Milestone Sprint Boards",
       "Standard Client Onboarding Guide"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/freelance-contractor-os/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_6xqgrjtijX3W2",
   },
   {
     id: "landing-page-wireframes",
@@ -81,7 +81,7 @@ export const products: Product[] = [
       "Typography & Spacing Design Tokens",
       "Copywriting placeholder formulas"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/conversion-landing-page-wireframes/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_ZXayvULEyrknp",
   },
   {
     id: "cold-outreach-sales-vault",
@@ -98,7 +98,7 @@ export const products: Product[] = [
       "Follow-up cadence timelines & subject line formulas",
       "Instant Notion and PDF access"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/b2b-sales-outreach-script-vault/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_WRULqEle5ClpS",
   },
   {
     id: "dashboard-ui-components",
@@ -117,7 +117,7 @@ export const products: Product[] = [
     ],
     isPopular: true,
     badge: "Popular",
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/tailwind-dashboard-ui-kit/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_GuXuhAQSrt7DI",
   },
   {
     id: "startup-legal-operations-pack",
@@ -134,7 +134,7 @@ export const products: Product[] = [
       "Standard Terms of Service & Privacy Templates",
       "Investor Monthly Update Framework"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/startup-legal-operating-agreements/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_8yUGltaZMrC4w",
   },
   {
     id: "complete-saas-design-system",
@@ -151,7 +151,7 @@ export const products: Product[] = [
       "Full Light & Dark Theme Support",
       "Component documentation & update guide"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/complete-saas-design-system/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_1vIuq0txZ6gjj",
   },
   {
     id: "nextjs-saas-boilerplate",
@@ -168,7 +168,7 @@ export const products: Product[] = [
       "MDX-powered documentation & blog engine",
       "1-Click Vercel deployment button"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/production-next-js-website-template",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_5mSeO3R3hFKzU",
   },
   {
     id: "agency-growth-scaling-suite",
@@ -185,7 +185,7 @@ export const products: Product[] = [
       "Hiring & Contractor Assessment Pipeline",
       "Step-by-step SOP library for client delivery"
     ],
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/agency-operations-scaling-suite/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_MaregbAFIIABf",
   },
   {
     id: "all-access-lifetime-bundle",
@@ -204,6 +204,6 @@ export const products: Product[] = [
     ],
     isFeatured: true,
     badge: "Best Value",
-    creemCheckoutUrl: "https://whop.com/craftkits-175e/the-all-access-lifetime-bundle/",
+    creemCheckoutUrl: "https://whop.com/checkout/plan_pFQ2N5ihVcHO0",
   },
 ];
